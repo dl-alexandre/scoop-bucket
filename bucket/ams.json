@@ -1,19 +1,19 @@
 {
-    "version": "0.0.13",
+    "version": "0.0.14",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dl-alexandre/Apple-Map-Server-CLI/releases/download/v0.0.13/ams-windows-amd64.tar.gz",
+            "url": "https://github.com/dl-alexandre/Apple-Map-Server-CLI/releases/download/v0.0.14/ams-windows-amd64.tar.gz",
             "bin": [
                 "ams.exe"
             ],
-            "hash": "48e1c5d4b8f3f111efeff386d79b7d8c990ac5938d95879260fc379e6085fa94"
+            "hash": "4d3b7e9d583dda9ee15187a060cdf3cdeee4fc0e348012021545589528c05ebe"
         },
         "arm64": {
-            "url": "https://github.com/dl-alexandre/Apple-Map-Server-CLI/releases/download/v0.0.13/ams-windows-arm64.tar.gz",
+            "url": "https://github.com/dl-alexandre/Apple-Map-Server-CLI/releases/download/v0.0.14/ams-windows-arm64.tar.gz",
             "bin": [
                 "ams.exe"
             ],
-            "hash": "5ffc9c8bf88c521d371f46bd772f1013f9b6aa8a5e54cd538fc14eba19900b08"
+            "hash": "c1fed81768f71dff3350e9f6da47b0d98db284fae7dc34cc6eb82cd1ee40964c"
         }
     },
     "homepage": "https://github.com/dl-alexandre/Apple-Map-Server-CLI",
