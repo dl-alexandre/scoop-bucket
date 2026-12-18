@@ -1,12 +1,12 @@
 {
-    "version": "0.1.3",
+    "version": "0.1.4",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dl-alexandre/Grokipedia-CLI/releases/download/v0.1.3/grokipedia-windows-amd64.zip",
+            "url": "https://github.com/dl-alexandre/Grokipedia-CLI/releases/download/v0.1.4/grokipedia-windows-amd64.zip",
             "bin": [
                 "grokipedia.exe"
             ],
-            "hash": "bed48bb90fb4d17d3cab6ff87991aaf9456e3e56b4b4385504b7042413c975bb"
+            "hash": "bfa8a959ef560a947765303cdb8321711ce4580731681ea4dde3b94f2f0e3ed2"
         }
     },
     "homepage": "https://github.com/dl-alexandre/Grokipedia-CLI",
