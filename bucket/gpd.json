@@ -1,19 +1,19 @@
 {
-    "version": "0.6.5",
+    "version": "0.6.6",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dl-alexandre/Google-Play-Developer-CLI/releases/download/v0.6.5/gpd_0.6.5_windows_x86_64.zip",
+            "url": "https://github.com/dl-alexandre/Google-Play-Developer-CLI/releases/download/v0.6.6/gpd_0.6.6_windows_x86_64.zip",
             "bin": [
                 "gpd.exe"
             ],
-            "hash": "63ab35e44c3c5f69789fa2f0203c183b6308d6655e8ec3b4cf7e6f3fc23dd7c5"
+            "hash": "64eb644649b6a93ea716fe7ed9966f6651ffcb41a2de2e152c27b92cb8fa2a5f"
         },
         "arm64": {
-            "url": "https://github.com/dl-alexandre/Google-Play-Developer-CLI/releases/download/v0.6.5/gpd_0.6.5_windows_arm64.zip",
+            "url": "https://github.com/dl-alexandre/Google-Play-Developer-CLI/releases/download/v0.6.6/gpd_0.6.6_windows_arm64.zip",
             "bin": [
                 "gpd.exe"
             ],
-            "hash": "d81d44fd83b4bc3134547c920e91a60c0aa13cbc8fd4c04f4d2336fef6884cba"
+            "hash": "e4348fbb31e639840f24b6027716e9c5aa639fc8f16af3cffd0c326bd3ad6052"
         }
     },
     "homepage": "https://github.com/dl-alexandre/Google-Play-Developer-CLI",
