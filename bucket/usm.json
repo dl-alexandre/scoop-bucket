@@ -1,19 +1,19 @@
 {
-    "version": "1.1.7",
+    "version": "1.1.8",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dl-alexandre/UniFi-Site-Manager-CLI/releases/download/v1.1.7/usm-windows-amd64.zip",
+            "url": "https://github.com/dl-alexandre/UniFi-Site-Manager-CLI/releases/download/v1.1.8/usm-windows-amd64.zip",
             "bin": [
                 "usm.exe"
             ],
-            "hash": "f651365ef95dbf1a0735b22adcc0c6fc1a6de828aeeaec7da1d66cf9ee07908b"
+            "hash": "59aa69311073e6d89a87859c4b160cc7e9971b2321542c467147c24f8f3b19f2"
         },
         "arm64": {
-            "url": "https://github.com/dl-alexandre/UniFi-Site-Manager-CLI/releases/download/v1.1.7/usm-windows-arm64.zip",
+            "url": "https://github.com/dl-alexandre/UniFi-Site-Manager-CLI/releases/download/v1.1.8/usm-windows-arm64.zip",
             "bin": [
                 "usm.exe"
             ],
-            "hash": "d4f93a675f8efcdf60bad2607e9ab12df7797c6d1817e204cdce21d33fe94cf6"
+            "hash": "24d7d98e83f9a27399a7ea06b27749ba829d9a1ef52dcf0ff8fd8683c769a8a0"
         }
     },
     "homepage": "https://github.com/dl-alexandre/UniFi-Site-Manager-CLI",
