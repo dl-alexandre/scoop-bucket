@@ -1,19 +1,19 @@
 {
-    "version": "0.0.4",
+    "version": "0.0.5",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dl-alexandre/X-CLI/releases/download/v0.0.4/x_Windows_x86_64.zip",
+            "url": "https://github.com/dl-alexandre/X-CLI/releases/download/v0.0.5/x_Windows_x86_64.zip",
             "bin": [
                 "x_Windows_x86_64/x.exe"
             ],
-            "hash": "d628af21d7effe647d09f158b39f5db9a98f74ba2346104ffb7d8879f42eaaf6"
+            "hash": "dd22ac55f29958422664c4ae30c262becb4ae5fa7a166b16545f9e0b8aa231a2"
         },
         "arm64": {
-            "url": "https://github.com/dl-alexandre/X-CLI/releases/download/v0.0.4/x_Windows_arm64.zip",
+            "url": "https://github.com/dl-alexandre/X-CLI/releases/download/v0.0.5/x_Windows_arm64.zip",
             "bin": [
                 "x_Windows_arm64/x.exe"
             ],
-            "hash": "c442d6f0c89d454f43071f9feba0787762abd069cd4307c86c899d5cfbd04072"
+            "hash": "ad4daf11218645f66fd72aa6c558a3dc72cc4bf04a9b9135341fc410b4bbb071"
         }
     },
     "homepage": "https://github.com/dl-alexandre/X-CLI",
