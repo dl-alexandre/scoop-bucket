@@ -1,19 +1,19 @@
 {
-    "version": "0.0.8",
+    "version": "0.0.9",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dl-alexandre/UPS-CLI/releases/download/v0.0.8/ups_Windows_x86_64.zip",
+            "url": "https://github.com/dl-alexandre/UPS-CLI/releases/download/v0.0.9/ups_Windows_x86_64.zip",
             "bin": [
                 "ups_Windows_x86_64/ups.exe"
             ],
-            "hash": "1fa126b03faa49f2eff3ee92accce770d14bbb0fa08e785b38c7e542b74ba93b"
+            "hash": "a05318e7b43d847733e2a85ba8f2bee0c9e858d4f7dcc57e4ec6a6ddb899456b"
         },
         "arm64": {
-            "url": "https://github.com/dl-alexandre/UPS-CLI/releases/download/v0.0.8/ups_Windows_arm64.zip",
+            "url": "https://github.com/dl-alexandre/UPS-CLI/releases/download/v0.0.9/ups_Windows_arm64.zip",
             "bin": [
                 "ups_Windows_arm64/ups.exe"
             ],
-            "hash": "360948b9915b3a1098077d7bfd9ef1afdb1961c23be34037a4f3917c46e2341d"
+            "hash": "d03298de475ff9f1fb4cadd91ca60e24db14c2191bb5178fc0263ac3579d8878"
         }
     },
     "homepage": "https://github.com/dl-alexandre/UPS-CLI",
