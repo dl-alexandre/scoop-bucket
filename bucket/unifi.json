@@ -1,19 +1,19 @@
 {
-    "version": "0.1.7",
+    "version": "0.1.8",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dl-alexandre/Local-UniFi-CLI/releases/download/v0.1.7/unifi-windows-amd64.tar.gz",
+            "url": "https://github.com/dl-alexandre/Local-UniFi-CLI/releases/download/v0.1.8/unifi-windows-amd64.tar.gz",
             "bin": [
                 "unifi.exe"
             ],
-            "hash": "18233c9695dbd3fc1f1f740402ef87b0a43da3d3d2990bbecc96bbdaf3d7e03e"
+            "hash": "a8fc24efc475796c4048319aac5a29fd646d7d516bf5292939d9e49d68b9ded4"
         },
         "arm64": {
-            "url": "https://github.com/dl-alexandre/Local-UniFi-CLI/releases/download/v0.1.7/unifi-windows-arm64.tar.gz",
+            "url": "https://github.com/dl-alexandre/Local-UniFi-CLI/releases/download/v0.1.8/unifi-windows-arm64.tar.gz",
             "bin": [
                 "unifi.exe"
             ],
-            "hash": "8ee3d363a16e5b378f35301b72726e469cffe824e4bef80909be2fa78616f5d6"
+            "hash": "393892789e9ece131e44511280f287a91e69f2c43e05ebdf7a8bbc727e57d66e"
         }
     },
     "homepage": "https://github.com/dl-alexandre/Local-UniFi-CLI",
