@@ -1,19 +1,19 @@
 {
-    "version": "0.0.10",
+    "version": "0.0.11",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dl-alexandre/App-StoreKit-CLI/releases/download/v0.0.10/ask-windows-amd64.tar.gz",
+            "url": "https://github.com/dl-alexandre/App-StoreKit-CLI/releases/download/v0.0.11/ask-windows-amd64.tar.gz",
             "bin": [
                 "ask.exe"
             ],
-            "hash": "3d143bf3d1a7ef456e7e3cb02f5885a2b70aecdb772306cd6474ca7835a7a854"
+            "hash": "3519fe12feef7ea62abf04fd0d92373c0ae5223ac7c9d77e16eff0442759cc96"
         },
         "arm64": {
-            "url": "https://github.com/dl-alexandre/App-StoreKit-CLI/releases/download/v0.0.10/ask-windows-arm64.tar.gz",
+            "url": "https://github.com/dl-alexandre/App-StoreKit-CLI/releases/download/v0.0.11/ask-windows-arm64.tar.gz",
             "bin": [
                 "ask.exe"
             ],
-            "hash": "a478418f36a93be79fc1e03346ebf1cddc1d6f24d5479c511bfba7cff12778a6"
+            "hash": "3ea8a9da9a0590b8a1b4233e0992edb85a0f6024311a8cfdb71672d705fb89e9"
         }
     },
     "homepage": "https://github.com/dl-alexandre/App-StoreKit-CLI",
