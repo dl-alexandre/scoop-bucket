@@ -1,19 +1,19 @@
 {
-    "version": "0.0.15",
+    "version": "0.0.16",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dl-alexandre/Apple-Business-Connect-CLI/releases/download/v0.0.15/abc-windows-amd64.zip",
+            "url": "https://github.com/dl-alexandre/Apple-Business-Connect-CLI/releases/download/v0.0.16/abc-windows-amd64.zip",
             "bin": [
                 "abc.exe"
             ],
-            "hash": "d31aad4735085ef2fa6448a2ae560e2645c4d983c944fa36aa6f3ff43de701ac"
+            "hash": "cfc4f5f74a9140f4b38308935dd3166a323a3f389bef37417a9297657e3bacf2"
         },
         "arm64": {
-            "url": "https://github.com/dl-alexandre/Apple-Business-Connect-CLI/releases/download/v0.0.15/abc-windows-arm64.zip",
+            "url": "https://github.com/dl-alexandre/Apple-Business-Connect-CLI/releases/download/v0.0.16/abc-windows-arm64.zip",
             "bin": [
                 "abc.exe"
             ],
-            "hash": "200dd18e1722d9e922728f2fc383034e23893bca95077f7b1abbaca3fd23b202"
+            "hash": "dfb9c6bb6feddf67b388425f8b6a7aa5078d98c4806a84bb8f6aa751e1d9c7f7"
         }
     },
     "homepage": "https://github.com/dl-alexandre/Apple-Business-Connect-CLI",
