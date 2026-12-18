@@ -1,19 +1,19 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dl-alexandre/cimis-cli/releases/download/v0.1.0/cimis-windows-amd64.zip",
+            "url": "https://github.com/dl-alexandre/cimis-cli/releases/download/v0.1.1/cimis-windows-amd64.zip",
             "bin": [
                 "cimis.exe"
             ],
-            "hash": "61f0be5d3e2332923306e464704cb29964ec9547ec693aed5a8467a0ecdbe8d8"
+            "hash": "03cf7f8590493ccdadf054c3317ccaf74a5c4dfd4def33f227ab50be8d5de61d"
         },
         "arm64": {
-            "url": "https://github.com/dl-alexandre/cimis-cli/releases/download/v0.1.0/cimis-windows-arm64.zip",
+            "url": "https://github.com/dl-alexandre/cimis-cli/releases/download/v0.1.1/cimis-windows-arm64.zip",
             "bin": [
                 "cimis.exe"
             ],
-            "hash": "0e6da774f19be922ae5de3af098056abd2babe496147239ed9f19ece9d72c4f9"
+            "hash": "a9326e97f11cf00f7c40573b0b29252f2a4be2a5294616a5a85430eefa0e8322"
         }
     },
     "homepage": "https://github.com/dl-alexandre/cimis-cli",
