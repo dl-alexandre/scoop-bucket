@@ -1,19 +1,19 @@
 {
-    "version": "0.0.8",
+    "version": "0.0.9",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dl-alexandre/MyMarketNews-CLI/releases/download/v0.0.8/mpr-windows-amd64.zip",
+            "url": "https://github.com/dl-alexandre/MyMarketNews-CLI/releases/download/v0.0.9/mpr-windows-amd64.zip",
             "bin": [
                 "mpr.exe"
             ],
-            "hash": "f3656c5eb0e7433a791b472b4832363ec58a93769ae4ccbdb34e9b8a671d692c"
+            "hash": "5f2f274b18db867957d21bdeb888d191f50a3b1e41fcee84c092ba92b7dccd2b"
         },
         "arm64": {
-            "url": "https://github.com/dl-alexandre/MyMarketNews-CLI/releases/download/v0.0.8/mpr-windows-arm64.zip",
+            "url": "https://github.com/dl-alexandre/MyMarketNews-CLI/releases/download/v0.0.9/mpr-windows-arm64.zip",
             "bin": [
                 "mpr.exe"
             ],
-            "hash": "6b30d1eae72437ca16205d6693ea87a6eb3ee05f58174c38c17bb7c2f5285272"
+            "hash": "b773a8f9af1d75bdc7a29722637f618036b94e852cb61682ac991f104832cebc"
         }
     },
     "homepage": "https://github.com/dl-alexandre/MyMarketNews-CLI",
