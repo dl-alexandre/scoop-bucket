@@ -1,19 +1,19 @@
 {
-    "version": "0.7.0",
+    "version": "0.7.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dl-alexandre/Google-Drive-CLI/releases/download/v0.7.0/gdrv-windows-amd64.zip",
+            "url": "https://github.com/dl-alexandre/Google-Drive-CLI/releases/download/v0.7.1/gdrv-windows-amd64.zip",
             "bin": [
                 "gdrv.exe"
             ],
-            "hash": "1cf619bf3bbeb87688b3e28b98866eb5f3ee045ff0ada0bd66619bb8b14ca4a6"
+            "hash": "103767ff1ce5f6b0007516ea1048790cdbec813a92b540df70dabff6e0d0bc50"
         },
         "arm64": {
-            "url": "https://github.com/dl-alexandre/Google-Drive-CLI/releases/download/v0.7.0/gdrv-windows-arm64.zip",
+            "url": "https://github.com/dl-alexandre/Google-Drive-CLI/releases/download/v0.7.1/gdrv-windows-arm64.zip",
             "bin": [
                 "gdrv.exe"
             ],
-            "hash": "def9cd05a7d2567a914e462f2cd77cd0aa4bd22b5231df777da2d3c2f00b7ea3"
+            "hash": "39bdb556359de0e43558bfe6a6329cb6d18c4da291cbd153f128f6fd27beb8f0"
         }
     },
     "homepage": "https://github.com/dl-alexandre/Google-Drive-CLI",
