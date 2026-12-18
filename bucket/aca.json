@@ -1,19 +1,19 @@
 {
-    "version": "0.0.6",
+    "version": "0.0.7",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dl-alexandre/Advance-Commerce-CLI/releases/download/v0.0.6/aca_0.0.6_windows_x86_64.tar.gz",
+            "url": "https://github.com/dl-alexandre/Advance-Commerce-CLI/releases/download/v0.0.7/aca_0.0.7_windows_x86_64.tar.gz",
             "bin": [
                 "aca.exe"
             ],
-            "hash": "dc9c1e9da32b8614a942b8452bf42282dd6171909ce62a1007aeca4e78851964"
+            "hash": "0649d9da8f7ca12f03dbccf9280912f94c81f1cc6eb5cc9f6d66ff26fbfcb85a"
         },
         "arm64": {
-            "url": "https://github.com/dl-alexandre/Advance-Commerce-CLI/releases/download/v0.0.6/aca_0.0.6_windows_arm64.tar.gz",
+            "url": "https://github.com/dl-alexandre/Advance-Commerce-CLI/releases/download/v0.0.7/aca_0.0.7_windows_arm64.tar.gz",
             "bin": [
                 "aca.exe"
             ],
-            "hash": "7fa5f83a0e6cfddce02c22abe183860b43de6ff04d7fa32726b552fbc41b6e70"
+            "hash": "735c8fd1309fbefe19af9651b658ea02a43a302ed85a1cfe719389a3d2032d63"
         }
     },
     "homepage": "https://github.com/dl-alexandre/Advance-Commerce-CLI",
